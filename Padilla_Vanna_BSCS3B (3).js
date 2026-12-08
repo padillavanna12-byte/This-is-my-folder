@@ -3,6 +3,7 @@ let studentName = "Vanna";
 let age = 20;
 let course = "BSCS";
 
+// Arrays containing subjects, grades, and activities
 let subjects = ["Web Development", "Java", "Database"];
 let grades = [95, 88, 92];
 let activities = ["Activities", "Midterm", "Final Exam"];
