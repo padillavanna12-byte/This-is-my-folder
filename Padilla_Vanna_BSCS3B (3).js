@@ -29,6 +29,7 @@ for (let i = 0; i < subjects.length; i++) {
     console.log(subjects[i]);
 }
 
+// Display all grades using a for loop
 console.log("My Grades:");
 for (let i = 0; i < grades.length; i++) {
     console.log(grades[i]);
