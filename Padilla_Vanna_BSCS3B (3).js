@@ -18,6 +18,7 @@ if (course === "BSCS") {
     console.log(studentName + " is a Computer Science student.");
 }
 
+// Check if the Web Development grade is passing
 if (grades[0] >= 75) {
     console.log("Web Development: Passed");
 }
