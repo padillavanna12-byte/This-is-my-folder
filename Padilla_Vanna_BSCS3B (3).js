@@ -35,6 +35,7 @@ for (let i = 0; i < grades.length; i++) {
     console.log(grades[i]);
 }
 
+// Display all activities using a for loop
 console.log("My Activities:");
 for (let i = 0; i < activities.length; i++) {
     console.log(activities[i]);
