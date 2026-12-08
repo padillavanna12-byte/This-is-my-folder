@@ -23,6 +23,7 @@ if (grades[0] >= 75) {
     console.log("Web Development: Passed");
 }
 
+// Display all subjects using a for loop
 console.log("My Subjects:");
 for (let i = 0; i < subjects.length; i++) {
     console.log(subjects[i]);
