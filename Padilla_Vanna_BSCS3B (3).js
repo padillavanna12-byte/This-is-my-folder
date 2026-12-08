@@ -1,3 +1,4 @@
+// Student information using variables
 let studentName = "Vanna";
 let age = 20;
 let course = "BSCS";
