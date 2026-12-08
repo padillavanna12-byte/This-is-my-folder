@@ -13,6 +13,7 @@ if (age >= 18) {
     console.log(studentName + " is already an adult.");
 }
 
+// Check if the student's course is BSCS
 if (course === "BSCS") {
     console.log(studentName + " is a Computer Science student.");
 }
