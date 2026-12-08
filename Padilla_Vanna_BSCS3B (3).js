@@ -8,6 +8,7 @@ let subjects = ["Web Development", "Java", "Database"];
 let grades = [95, 88, 92];
 let activities = ["Activities", "Midterm", "Final Exam"];
 
+// Check if the student is 18 or older
 if (age >= 18) {
     console.log(studentName + " is already an adult.");
 }
